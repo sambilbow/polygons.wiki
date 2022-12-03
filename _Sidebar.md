@@ -1,4 +1,4 @@
-# `polygons~` wiki 
+# `polygons~` Guide 
 * [Getting Started](https://www.github.com/sambilbow/polygons/wiki/)
 
 ## Checking
