@@ -9,4 +9,4 @@ As a direct consequence of witnessing participants enjoyment and play with [_pol
 
 polygons~ is a fifteen-minute experimental audiovisual AR improvisation using an AR performance ecosystem including three instruments: ambi, click-+, and hands.
 
-If you're interested in the general components and features used in the polygons~ experience, check out the [wiki from polaris~](https://github.com/sambilbow/polaris/wiki#components)
+If you're interested in the general components and features used in the polygons~ experience, check out the [wiki from polaris~](https://github.com/sambilbow/polaris/wiki#components) to get up to speed.
