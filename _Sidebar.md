@@ -1,5 +1,5 @@
 # `polygons~` wiki 
-* [Home](https://www.github.com/sambilbow/polygons/wiki/Home)
+* [Getting Started](https://www.github.com/sambilbow/polygons/wiki/)
 
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/polygons/wiki/Software-Requirements)
