@@ -15,6 +15,5 @@
   * [click+-](https://www.github.com/sambilbow/polygons/wiki/Instruments#click+-)
   * [hands](https://www.github.com/sambilbow/polygons/wiki/Instruments#hands)
 * [Performance Setup](https://www.github.com/sambilbow/polygons/wiki/Performance-Setup)
-  * [Space](https://www.github.com/sambilbow/polygons/wiki/Performance-Setup#space)
   * [Visual](https://www.github.com/sambilbow/polygons/wiki/Performance-Setup#visual)
   * [Audio](https://www.github.com/sambilbow/polygons/wiki/Performance-Setup#audio)
