@@ -1,13 +1,14 @@
 # `polygons~` Guide 
 * [Getting Started](https://www.github.com/sambilbow/polygons/wiki/)
-
+* [What makes polygons~?](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons)
+  * [Components](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons#components)
+  * [Features](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons#features)
+    * [Hardware](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons#hardware)
+    * [Engine](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons#engine)
+    * [Audio](https://www.github.com/sambilbow/polygons/wiki/What-makes-polygons#audio)
 ## Checking
 * [Software Requirements](https://www.github.com/sambilbow/polygons/wiki/Software-Requirements)
 * [Hardware Requirements](https://www.github.com/sambilbow/polygons/wiki/Hardware-Requirements)
-
-## Making
-* [Building Hardware](https://www.github.com/sambilbow/polygons/wiki/Building-Hardware)
-* [Running Software](https://www.github.com/sambilbow/polygons/wiki/Running-Software)
 
 ## Musicking
 * [Instruments](https://www.github.com/sambilbow/polygons/wiki/Instruments)
