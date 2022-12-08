@@ -1,5 +1,4 @@
-## Space
-
 ## Visual
-
+ For translating my visual experience (I deemed this necessary for the audience to understand my gestures and their links to musical outcomes) I would project the real-time hybrid composite feed (made up of a black and white video feed from one of the head-mounted sensors on the headset with an overlay of the Unity scene) on the wall behind me
 ## Audio
+For the audio, I replaced my bone-conduction headphones (sacrificing some of my own 3D audio immersion) with the PA system of the venue. The panning would be reversed so that my gestures and movements would translate realistically to the audiences auditory perspective, i.e. the movement of my hand during the performance of hands across my body from left to right would transfer to the sound panning house-right to house-left rather than stage-left to stage-right
